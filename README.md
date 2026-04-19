@@ -1,7 +1,7 @@
 ## 👋 Hi, I’m Ron !
 
 ### 🚀 About Me
-I am currently a **Data Science student at UC Berkeley**, exploring how data, software, and thoughtful design come together to solve meaningful problems. I’m particularly interested in how models behave in practice and how systems can be designed to support reliable, real world decision making.
+I am currently a **Data Science student at UC Berkeley**, exploring how data, software, and thoughtful design come together to solve meaningful problems. With a background in Software Engineering, I’m particularly interested in how models behave in practice and how systems can be designed to support reliable, real world decision making.
 
 ---
 
